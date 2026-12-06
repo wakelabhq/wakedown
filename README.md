@@ -8,7 +8,7 @@ For product pages, installation guides and changelogs, visit **[wakelabhq.com](h
 
 | Product | Type | Formats | Status |
 | --- | --- | --- | --- |
-| **wakeSCOPE** | Real-time waveform radar | Max for Live (`VST3 & AU` upcoming) | [v1.0.0 Available](https://github.com/wakelabhq/wakedown/releases/tag/wakescope-v1.0.0) |
+| **wakeSCOPE** | Real-time waveform radar | Max for Live (`VST3 & AU` upcoming) | [v1.0.0 Available](https://wakelabhq.com/wakescope/) |
 | **wakeCRUSHER** | Grit, filter and crush box | VST3 & AU (macOS) · VST3 (Windows) | Coming soon |
 | **wakeLOUD** | One-knob drive machine | VST3 & AU (macOS) · VST3 (Windows) | Coming soon |
 | **wakePUNCH** | 6-stage drum shaper | VST3 & AU (macOS) · VST3 (Windows) | Coming soon |
